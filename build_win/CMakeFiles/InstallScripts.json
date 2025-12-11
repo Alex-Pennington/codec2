@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/pennington_m110a_demod/extern/codec2/build_win/cmake_install.cmake",
+		"D:/pennington_m110a_demod/extern/codec2/build_win/src/cmake_install.cmake",
+		"D:/pennington_m110a_demod/extern/codec2/build_win/demo/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

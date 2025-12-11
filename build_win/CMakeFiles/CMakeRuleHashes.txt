@@ -1,0 +1,10 @@
+# Hashes of file build rules.
+bbae99ae0c1b185867805fdf0c049c98 CMakeFiles/dist
+9358fa2b874eac507fa264a5f3f7e61b src/codebook.c
+ab602aa27aba6f4fd9df69e0326f2a73 src/codebookd.c
+65295d0de9e62cf421e493b77b834cea src/codebookge.c
+81606b3df692f3e33a16399e1f44d041 src/codebookjmv.c
+346409606fa845befa0fb58a32e5932f src/codebooknewamp1.c
+e4dd0f0c7d1868e65e3b0ec796387ff9 src/codebooknewamp1_energy.c
+94146ab270856df523e6a0e3c83755dd src/codebooknewamp2.c
+a748d923b68e3e992784ac4229e5c5a3 src/codebooknewamp2_energy.c
